@@ -17,6 +17,17 @@ Map every Indian PIN code and village to its Assembly Constituency (Vidhan Sabha
 
 `index.html` in this repository is the ready-to-host lookup page. Its data is encrypted and compressed, CSV export is turned off, and automated scrapers are blocked. To publish it free with GitHub Pages, go to **Settings → Pages**, choose **Deploy from a branch**, and select the `main` branch and the `/ (root)` folder. The site will be live at `https://<your-username>.github.io/<repo-name>/` within a minute or two.
 
+### Deploy to Vercel
+
+The repository is ready for Vercel zero-config static hosting:
+
+1. Import the repository in Vercel.
+2. Leave **Framework Preset** as **Other**.
+3. Leave the **Root Directory** and **Build Command** unset.
+4. Deploy.
+
+Vercel will serve `index.html` at `/`. The included `vercel.json` enables clean URLs and security headers; `.vercelignore` excludes source-boundary and build-only files.
+
 ## What it does
 
 A single Python script reads KML boundary files and produces:
