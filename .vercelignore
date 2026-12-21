@@ -1,0 +1,15 @@
+.git
+.github
+.vscode
+__pycache__
+.venv
+venv
+kml
+output
+*.kml
+*.kmz
+*.xlsx
+*.csv
+lookup_data.json
+india_pincode_vidhan_sabha.py
+requirements.txt
