@@ -5,6 +5,7 @@ kml/
 
 # Build outputs (contain the raw, unprotected data)
 output/
+dist/
 lookup_data.json
 *.xlsx
 village_hierarchy.csv

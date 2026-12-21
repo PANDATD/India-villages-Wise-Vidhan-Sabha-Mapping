@@ -23,10 +23,11 @@ The repository is ready for Vercel zero-config static hosting:
 
 1. Import the repository in Vercel.
 2. Leave **Framework Preset** as **Other**.
-3. Leave the **Root Directory** and **Build Command** unset.
-4. Deploy.
+3. Leave the **Root Directory** unset.
+4. Vercel will run `npm run build` and publish the `dist` directory.
+5. Deploy.
 
-Vercel will serve `index.html` at `/`. The included `vercel.json` enables clean URLs and security headers; `.vercelignore` excludes source-boundary and build-only files.
+Vercel will serve the built `dist/index.html` at `/`. The included `vercel.json` enables clean URLs and security headers; `.vercelignore` excludes source-boundary and build-only files.
 
 ## What it does
 

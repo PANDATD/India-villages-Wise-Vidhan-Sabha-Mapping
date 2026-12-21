@@ -1,0 +1,8 @@
+{
+  "name": "india-pincode-vidhan-sabha",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs"
+  }
+}
